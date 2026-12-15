@@ -161,6 +161,8 @@ The proof is the identity $z^\top Q z = f(z)^\top \theta$. Without the constrain
 
 # Estimation and inference {#sec-inference}
 
+AI assistants (Claude Opus 5.5, Anthropic; ChatGPT, OpenAI) were used to draft parts of the text, the R code and the proofs, and to check derivations. All derivations were checked by the authors, and all numerical results were reproduced by running the code in the public repository.
+
 ## Least squares is convex {#sec-convex}
 
 We estimate $\theta$ by least squares,
@@ -405,7 +407,7 @@ The authors declare no conflict of interest.
 
 # Use of artificial intelligence {.unnumbered}
 
-AI assistants (Claude, Anthropic; ChatGPT, OpenAI) were used to draft text, code and proofs and to check derivations. The authors reviewed all content and take responsibility for it.
+AI assistants (Claude Opus 5.5, Anthropic; ChatGPT, OpenAI) were used to draft text, code and proofs and to check derivations. The authors reviewed all content and take responsibility for it.
 
 # References {.unnumbered}
 

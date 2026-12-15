@@ -24,4 +24,4 @@
 
 **Data and code availability:** The SUPPORT data are available from the Vanderbilt Department of Biostatistics data repository (<https://hbiostat.org/data>), and the Survey of Labour and Income Dynamics extract from the R package carData. All analyses were done in R with mgcv. Code reproducing every number, table and figure is available at <https://github.com/jinseob2kim/MDLM>.
 
-**Use of artificial intelligence:** AI assistants (Claude, Anthropic; ChatGPT, OpenAI) were used to draft text, code and proofs and to check derivations. The authors reviewed all content and take responsibility for it.
+**Use of artificial intelligence:** AI assistants (Claude Opus 5.5, Anthropic; ChatGPT, OpenAI) were used to draft text, code and proofs and to check derivations. The authors reviewed all content and take responsibility for it.
