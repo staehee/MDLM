@@ -3,10 +3,27 @@ title: "Supplementary material"
 subtitle: "How a Straight Line Draws a U: The multidimensional linear model and inference for the nadir"
 author:
   - name: Jinseob Kim
+    corresponding: true
+    email: jinseob2kim@gmail.com
+    orcid: 0000-0002-9403-605X
     affiliations:
-      - name: Zarathu Co., Ltd.
-        city: Seoul
-        country: Republic of Korea
+      - ref: zarathu
+  - name: Taehee Shin
+    orcid: 0009-0009-0823-5377
+    affiliations:
+      - ref: zarathu
+      - ref: yonsei
+affiliations:
+  - id: zarathu
+    name: Zarathu Co., Ltd.
+    city: Seoul
+    country: Republic of Korea
+  - id: yonsei
+    name: Department of Applied Statistics, Yonsei University
+    address: 50 Yonsei-ro, Seodaemun-gu
+    city: Seoul
+    postal-code: "03722"
+    country: Republic of Korea
 date: last-modified
 bibliography: references.bib
 csl: american-medical-association.csl

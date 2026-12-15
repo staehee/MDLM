@@ -3,10 +3,27 @@ title: "How a Straight Line Draws a U"
 subtitle: "The multidimensional linear model and inference for the nadir"
 author:
   - name: Jinseob Kim
+    corresponding: true
+    email: jinseob2kim@gmail.com
+    orcid: 0000-0002-9403-605X
     affiliations:
-      - name: Zarathu Co., Ltd.
-        city: Seoul
-        country: Republic of Korea
+      - ref: zarathu
+  - name: Taehee Shin
+    orcid: 0009-0009-0823-5377
+    affiliations:
+      - ref: zarathu
+      - ref: yonsei
+affiliations:
+  - id: zarathu
+    name: Zarathu Co., Ltd.
+    city: Seoul
+    country: Republic of Korea
+  - id: yonsei
+    name: Department of Applied Statistics, Yonsei University
+    address: 50 Yonsei-ro, Seodaemun-gu
+    city: Seoul
+    postal-code: "03722"
+    country: Republic of Korea
 date: last-modified
 abstract: |
   The exposure at the bottom of a U-shaped association, the nadir, is often the quantity of interest. Quadratic regression assumes parabolic arms; splines give the nadir only as the minimiser of a fitted curve. We develop a geometric alternative. As the exposure increases, a vector moves along a straight line; the outcome records its length. The mean is a hyperbola parametrised by the nadir, the floor and the slope of the arms. Covariates are further directions: the component along the motion shifts the nadir and the perpendicular component sets the floor, so an exposure–covariate interaction becomes an angle. Imaginary axes produce inverted-U shapes. The model is a power-link generalized linear model with a quadratic predictor; its exponent λ is 1 for quadratic regression and 2 for the hyperbola. When the design and the curve are symmetric about the nadir, any symmetric model with a unique best fit recovers it, whatever its arms. In unbalanced designs wrong arms can bias the nadir and create spurious subgroup differences. For a normal exposure and a fixed exponent between 1 and 2, too-steep arms push the nadir away from the data and too-flat arms pull it towards them; a uniform exposure of equal mean and variance can reverse this. In simulations, four-knot restricted cubic splines and fractional polynomials were also biased. Estimating λ restores consistency when the true curve belongs to the family, under conditions on the design and search range. Applications to hospital stays and wage–age profiles illustrate the results.
@@ -374,17 +391,21 @@ The analogy with relativity that motivated the model [@kim2018; @kim2019] should
 
 The SUPPORT data are available from the Vanderbilt Department of Biostatistics data repository (<https://hbiostat.org/data>), and the Survey of Labour and Income Dynamics extract from the R package carData.[@fox2019] All analyses were done in R (version 4.6.1)[@rcore2026] with mgcv.[@wood2017] Code reproducing the analyses, tables and figures is available at <https://github.com/jinseob2kim/MDLM>.
 
+# Author contributions {.unnumbered}
+
+Jinseob Kim: Conceptualization; Methodology; Formal analysis; Writing – original draft; Writing – review & editing; Supervision. Taehee Shin: Methodology; Software; Validation; Formal analysis; Writing – review & editing; Visualization. Both authors approved the final manuscript.
+
 # Funding {.unnumbered}
 
 This work received no specific funding.
 
 # Conflict of interest {.unnumbered}
 
-The author declares no conflict of interest.
+The authors declare no conflict of interest.
 
 # Use of artificial intelligence {.unnumbered}
 
-AI assistants (Claude, Anthropic; ChatGPT, OpenAI) were used to draft text, code and proofs and to check derivations. The author reviewed all content and takes responsibility for it.
+AI assistants (Claude, Anthropic; ChatGPT, OpenAI) were used to draft text, code and proofs and to check derivations. The authors reviewed all content and take responsibility for it.
 
 # References {.unnumbered}
 

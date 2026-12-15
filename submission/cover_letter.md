@@ -1,11 +1,11 @@
-[Date]
+15 December 2026
 
-The Editor
+The Editor\
 *Statistics in Medicine*
 
 Dear Editor,
 
-I am submitting the manuscript "How a Straight Line Draws a U: The multidimensional linear model and inference for the nadir" for consideration as a Research Article in *Statistics in Medicine*.
+On behalf of my co-author, Taehee Shin, I am submitting our manuscript "How a Straight Line Draws a U: The multidimensional linear model and inference for the nadir" for consideration as a Research Article in *Statistics in Medicine*.
 
 The exposure at the bottom of a U-shaped association, the nadir, is often what clinicians want to know: the blood pressure, serum sodium or body mass index associated with the lowest risk. It is usually read off a quadratic regression or a spline. The manuscript shows that where such a fit puts the nadir depends on the shape it assumes for the arms of the curve, and that, for a normal exposure, the resulting error has a predictable direction.
 
@@ -19,14 +19,14 @@ The main contributions are as follows.
 
 The applications, length of hospital stay in SUPPORT with six physiological exposures and the age–wage profile in the Survey of Labour and Income Dynamics, show a U and an inverted U. Neither dataset favoured $\lambda = 2$, and the manuscript says so in the Introduction: the geometry does not need the hyperbola, since the nadir, its shift by covariates and the angles between directions are functions of the quadratic form for every $\lambda$, and the floor and its lift are read from it through $\lambda$.
 
-I think the work suits *Statistics in Medicine* because nadirs are routinely reported in clinical and epidemiological research and often compared across subgroups, and the results translate into simple advice: check whether the design is symmetric about the nadir, estimate the shape of the arms, and estimate it in each subgroup and check each fit with the score test before comparing nadirs. The theory and simulations concern continuous outcomes, but the symmetry result (part (a) of Theorem 1) carries over to a binomial likelihood, which covers binary outcomes such as mortality, and to a Poisson likelihood without an offset.
+We think the work suits *Statistics in Medicine* because nadirs are routinely reported in clinical and epidemiological research and often compared across subgroups, and the results translate into simple advice: check whether the design is symmetric about the nadir, estimate the shape of the arms, and estimate it in each subgroup and check each fit with the score test before comparing nadirs. The theory and simulations concern continuous outcomes, but the symmetry result (part (a) of Theorem 1) carries over to a binomial likelihood, which covers binary outcomes such as mortality, and to a Poisson likelihood without an offset.
 
-The model was first described informally in two blog posts in Korean by the author (2018 and 2019), which are cited in the manuscript. This manuscript is its first full development; it has not been published and is not under consideration elsewhere. Code reproducing every number, table and figure is publicly available at <https://github.com/jinseob2kim/MDLM>. The use of AI assistants is disclosed in the manuscript.
+The model was first described informally in two blog posts in Korean by the first author (2018 and 2019), which are cited in the manuscript. This manuscript is its first full development; it has not been published and is not under consideration elsewhere. Code reproducing every number, table and figure is publicly available at <https://github.com/jinseob2kim/MDLM>. The use of AI assistants is disclosed in the manuscript.
 
-The author declares no conflict of interest.
+The authors declare no conflict of interest. Both authors have approved the manuscript and agree to its submission.
 
 Sincerely,
 
-Jinseob Kim
-Zarathu Co., Ltd., Seoul, Republic of Korea
-jinseob2kim@zarathu.com
+Jinseob Kim (corresponding author)\
+Zarathu Co., Ltd., B-1513, 201 Songpa-daero, Songpa-gu, Seoul 05854, Republic of Korea\
+jinseob2kim@gmail.com
